@@ -123,43 +123,72 @@
 
             <article class="item">
                 <div class="item-header">
-                    <h4>TodoApp — Web SSR Edge &amp; Windows Desktop AI Task Manager</h4>
-                    <span class="time">12/2026</span>
+                    <h4>HCMUE Journey — Hồ sơ Học tập &amp; Thư viện Sinh viên</h4>
+                    <span class="time">Staging</span>
                 </div>
-                <div class="location">Rust (Cloudflare Workers, Askama, HTMX) · Tauri v2 · React 19 · TypeScript · D1 / SQLite · Gemini AI</div>
+                <div class="location">Next.js 16 · React 19 · TypeScript · .NET 10 · GraphQL / REST · MongoDB · S3</div>
                 <ul class="des">
-                    <li>Xây dựng Web SSR chạy trên Cloudflare Workers + D1 (0ms cold-start) kết hợp ứng dụng Desktop Windows offline-first dùng SQLite cục bộ và hàng đợi đồng bộ hai chiều LWW.</li>
-                    <li>Tích hợp trợ lý Gemini AI Function Calling quản lý tác vụ tiếng Việt và CI/CD tự động build bản cài Windows (GitHub Actions).</li>
+                    <li>Xây dựng nền tảng quản lý điểm, tính GPA theo quy chế HCMUE, lưu minh chứng rèn luyện và chia sẻ tài liệu theo học phần; hỗ trợ nhập bảng điểm CSV/Excel và xuất CSV/Excel/PDF.</li>
+                    <li>Thiết kế portfolio mặc định riêng tư, chia sẻ có thời hạn, kho tệp tương thích S3 và xuất/khôi phục dữ liệu cá nhân; bổ sung kiểm thử xUnit, Playwright và GitHub Actions CI.</li>
+                </ul>
+            </article>
+
+            <article class="item">
+                <div class="item-header">
+                    <h4>MikuTodo — Quản lý Công việc &amp; Trợ lý AI</h4>
+                    <span class="time">Đã phát hành</span>
+                </div>
+                <div class="location">Rust · Cloudflare Workers / D1 · Tauri v2 · React 19 · TypeScript · SQLite · Gemini</div>
+                <ul class="des">
+                    <li>Phát triển bản Web, Windows và Android WebView; bản Windows hỗ trợ làm việc ngoại tuyến với SQLite, hàng đợi thao tác và đồng bộ hai chiều với D1.</li>
+                    <li>Tích hợp lịch tuần kéo thả, tác vụ lặp và trợ lý Gemini đề xuất lịch/chia nhỏ công việc, cho phép duyệt trước khi áp dụng; tự động triển khai Web và đóng gói Windows qua GitHub Actions.</li>
                 </ul>
                 <div class="links">
                     <a class="web" href="https://todoapp-rust.minquan-kun.workers.dev" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                    <a class="web" href="https://github.com/MinQuan-kun/TodoApp" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="web" href="https://github.com/MinQuan-kun/MikuTodo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="web" href="https://github.com/MinQuan-kun/MikuTodo/releases" target="_blank" rel="noopener noreferrer">Windows / Android</a>
                 </div>
             </article>
 
             <article class="item">
                 <div class="item-header">
-                    <h4>HCMUE Journey — Nền tảng Học thuật &amp; Lưu trữ Tài liệu Sinh viên</h4>
-                    <span class="time">12/2026</span>
+                    <h4>Stagebox — Thư viện &amp; Trình Chạy Dự án</h4>
+                    <span class="time">Đang nâng cấp</span>
                 </div>
-                <div class="location">Next.js 16 · React 19 · TypeScript · .NET 10 (HotChocolate GraphQL) · MongoDB · Three.js · Docker / K8s</div>
+                <div class="location">Rust · Axum · Tokio · redb · WebView2 (wry / tao) · Git · JavaScript</div>
                 <ul class="des">
-                    <li>Phát triển hệ thống tính GPA chuẩn HCMUE, dòng thời gian học tập, thẻ sinh viên 3D tương tác và trang portfolio công khai.</li>
-                    <li>Tích hợp lưu trữ &amp; xem trước tài liệu đa định dạng qua Google Drive API v3 / Cloudinary, phân quyền JWT, unit test xUnit, E2E Playwright và GitHub Actions CI.</li>
+                    <li>Xây dựng ứng dụng Windows nhập kho GitHub, quét/gắn dự án cục bộ, tìm kiếm theo nhãn và quản lý phiên bản; mở mã nguồn bằng VS Code hoặc Terminal.</li>
+                    <li>Phát triển bộ chạy Web, ứng dụng Windows và CLI với nhật ký, quản lý tiến trình và lựa chọn mở trong StageOS hoặc ứng dụng bên ngoài.</li>
+                    <li>Đã có bản phát hành Windows; tiếp tục hoàn thiện tính năng, cải thiện trải nghiệm sử dụng và nâng cấp ứng dụng.</li>
+                </ul>
+            </article>
+
+            <article class="item">
+                <div class="item-header">
+                    <h4>GameNode Learn — Học Unity &amp; C# Tương tác</h4>
+                    <span class="time">Staging</span>
+                </div>
+                <div class="location">React 19 · TypeScript · Rust / WebAssembly · CodeMirror · React Flow · Workers / D1</div>
+                <ul class="des">
+                    <li>Xây dựng 7 khóa học Unity 2D/C# tiếng Việt gồm 26 bài, 78 bài tập lập trình, 26 câu dự đoán và 78 câu quiz; gắn nội dung với game mẫu Crystal Garden và Bunny Adventure.</li>
+                    <li>Phát triển bộ phân tích/chấm tập con C# bằng Rust/WebAssembly chạy trong Web Worker, kết hợp CodeMirror, phản hồi trên Canvas và kiểm tra lại kết quả qua API.</li>
+                    <li>Thiết kế lộ trình kéo thả bằng React Flow; lưu tiến độ và bản nháp của khách trong IndexedDB, đồng bộ bài chính và quiz khi đăng nhập; triển khai bản staging trên Cloudflare Workers + D1.</li>
                 </ul>
                 <div class="links">
-                    <a class="web" href="https://github.com/MinQuan-kun/HCMUE-Journey" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="web" href="https://gamenode-learn-staging.minquan-kun.workers.dev/" target="_blank" rel="noopener noreferrer">Live Demo (Staging)</a>
                 </div>
             </article>
 
             <article class="item">
                 <div class="item-header">
                     <h4>Ikkun Workspace — Portfolio 3D Tương tác</h4>
-                    <span class="time">12/2026</span>
+                    <span class="time">Web 3D</span>
                 </div>
-                <div class="location">Next.js 16 · React 19 · TypeScript · Three.js · Tailwind CSS v4 · next-intl (EN/VI)</div>
+                <div class="location">Next.js 16 · React 19 · TypeScript · Three.js · Tailwind CSS v4 · next-intl</div>
                 <ul class="des">
-                    <li>Xây dựng không gian làm việc 3D tương tác với hệ điều hành giả lập trên màn hình (IkkunOS), hỗ trợ song ngữ Anh–Việt, điều khiển mobile và tối ưu SEO.</li>
+                    <li>Kết hợp WebGLRenderer và CSS3DRenderer để đưa giao diện IkkunOS lên hai màn hình trong phòng 3D; mô phỏng cửa sổ ứng dụng, thanh tác vụ, Start Menu và nhúng Web App/game.</li>
+                    <li>Xây dựng ánh sáng theo thời gian UTC+7, rèm cửa tương tác, camera tự phóng tới màn hình và điều khiển cảm ứng; hỗ trợ Việt–Anh cùng Dev Studio tùy chỉnh phòng/ứng dụng trong môi trường phát triển.</li>
+                    <li>Tối ưu tài nguyên bằng mô hình GLB nén Draco/WebP và cập nhật shadow map theo yêu cầu; bổ sung metadata song ngữ, OpenGraph, sitemap và triển khai trên Vercel.</li>
                 </ul>
                 <div class="links">
                     <a class="web" href="https://ikkun-workspace.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
@@ -169,58 +198,33 @@
 
             <article class="item">
                 <div class="item-header">
-                    <h4>MiraiStories — Nền tảng Đọc &amp; Sáng tác Truyện</h4>
-                    <span class="time">06/2026</span>
+                    <h4>Bunny Adventure — Game Đi cảnh 2D</h4>
+                    <span class="time">Web / Windows</span>
                 </div>
-                <div class="location">Node.js · Express · MongoDB (Mongoose) · Cloudinary · HTML5 / CSS3</div>
+                <div class="location">Unity 6 · C# · Physics 2D · Tilemap · WebGL</div>
                 <ul class="des">
-                    <li>Xây dựng ứng dụng web full-stack hỗ trợ sáng tác, đọc truyện theo chương, quản lý thể loại, bình luận và lưu trữ ảnh qua Cloudinary.</li>
+                    <li>Phát triển 4 màn chơi với nhảy đôi, điều chỉnh độ cao nhảy, bệ di động, checkpoint, kẻ địch và hệ thống lưu kỷ lục/mở màn; hỗ trợ bàn phím và nút cảm ứng, phát hành trên itch.io.</li>
                 </ul>
                 <div class="links">
-                    <a class="web" href="https://github.com/MinQuan-kun/MiraiStories" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="web" href="https://lkkun.itch.io/bunny-adventure" target="_blank" rel="noopener noreferrer">Chơi thử</a>
+                    <a class="web" href="https://github.com/MinQuan-kun/Bunny-Adventure" target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
             </article>
 
             <article class="item">
                 <div class="item-header">
-                    <h4>CyberOps Manager — Hệ thống Quản lý Cyber Game</h4>
-                    <span class="time">Dự án nhóm</span>
+                    <h4>UsagiMon — Hiệp khách Linh thú</h4>
+                    <span class="time">Demo trên itch.io</span>
                 </div>
-                <div class="location">Next.js · Node.js · Socket.io · PostgreSQL · Gemini AI</div>
+                <div class="location">Unity 6 · C# · URP 2D · JSON / IndexedDB · WebGL / Windows</div>
                 <ul class="des">
-                    <li>Quản lý tiệm net thời gian thực với sơ đồ máy tính đồng bộ qua Socket.io, quản lý nạp tiền/phiên chơi, gọi món trực tuyến và trợ lý Gemini AI.</li>
+                    <li>Phát triển chiến đấu theo lượt 3v3 với đội hình tối đa 6 linh thú, thứ tự hành động theo tốc độ, tương khắc 5 hệ, đổi quân, thủ thế và AI trùm.</li>
+                    <li>Xây dựng khám phá 8 hướng qua làng và 3 vùng chiến đấu, kết hợp thu phục linh thú, nhiệm vụ, rương, cổng chuyển vùng và nhật ký; hỗ trợ giao diện Việt–Anh.</li>
+                    <li>Triển khai lưu tự động bằng JSON trên Windows và IndexedDB trên WebGL, xuất/nhập mã lưu và đọc dữ liệu phiên bản cũ; đóng gói hai nền tảng, bổ sung QA tự động cho chiến dịch, bản đồ và lưu game.</li>
                 </ul>
                 <div class="links">
-                    <a class="web" href="https://internet-coffee-manager-d87o.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                    <a class="web" href="https://github.com/mrt223/internet-coffee-manager" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="web" href="https://lkkun.itch.io/usagimon" target="_blank" rel="noopener noreferrer">Chơi thử / Tải Windows</a>
                 </div>
-            </article>
-
-            <article class="item">
-                <div class="item-header">
-                    <h4>Mirai Store — Sàn Bán Game Bản Quyền</h4>
-                    <span class="time">Full-Stack</span>
-                </div>
-                <div class="location">Laravel 11 · MongoDB · Tailwind CSS · Docker · MoMo / PayPal</div>
-                <ul class="des">
-                    <li>Phát triển nền tảng bán game bản quyền tích hợp AI Chatbot gợi ý game, thanh toán trực tuyến MoMo &amp; PayPal và đóng gói triển khai Docker.</li>
-                </ul>
-                <div class="links">
-                    <a class="web" href="https://mirai-store-pzz3.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                    <a class="web" href="https://github.com/minquan-kun/shop_game" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </div>
-            </article>
-
-            <article class="item">
-                <div class="item-header">
-                    <h4>Các Dự án Web, Desktop, Game &amp; NCKH Khác</h4>
-                    <span class="time">2023–2026</span>
-                </div>
-                <div class="location">React · Next.js · Electron · Unity (C#) · Python (OpenGL) · AppSheet</div>
-                <ul class="des">
-                    <li><b>Web &amp; Desktop:</b> RoadMap GameDev (<a class="inline-link" href="https://roadmap-gamedev.onrender.com" target="_blank" rel="noopener noreferrer">Demo</a>), Ciname Galyxa, Manager App (Electron RBAC), MikuPix (<a class="inline-link" href="https://minquan-kun.github.io/MikuPix/" target="_blank" rel="noopener noreferrer">Demo</a>), Trick or Treat.</li>
-                    <li><b>Game &amp; No-Code:</b> Basic Platformer (Unity/C# <a class="inline-link" href="https://gamebeta2d.netlify.app" target="_blank" rel="noopener noreferrer">WebGL</a>), UsagiMon (Python/OpenGL 2D RPG) và eFastStore (AppSheet — Giải Ba NCKH cấp khoa 09/2023).</li>
-                </ul>
             </article>
         </section>
     </main>
